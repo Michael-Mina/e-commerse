@@ -86,6 +86,10 @@ const Navbar: React.FC = () => {
               </div>
             </div>
             
+            <Link to="/editor-2d" className="text-white hover:text-cosmic font-medium">
+              🎨 Editor 2D
+            </Link>
+            
             <Link to="/cart" className="relative p-2 text-white hover:text-cosmic">
                 <FaShoppingCart className="h-6 w-6" />
               {totalItems > 0 && (
@@ -173,6 +177,14 @@ const Navbar: React.FC = () => {
                 onClick={() => setIsMenuOpen(false)}
               >
                 Productos
+              </Link>
+              
+              <Link
+                to="/editor-2d"
+                className="block px-4 py-2 text-white hover:bg-cosmic hover:text-white rounded-lg"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                🎨 Editor 2D
               </Link>
               
               {/* Categorías dinámicas en móvil */}

@@ -28,7 +28,9 @@ import EditProduct from './pages/admin/EditProduct';
 import AdminSetup from './pages/admin/AdminSetup';
 import ContentManagement from './pages/admin/ContentManagement';
 import StorageTest from './pages/admin/StorageTest';
-import CustomDesign from './pages/CustomDesign';
+import TemplateManager from './pages/admin/TemplateManager';
+import Editor2D from './pages/Editor2D';
+import Preview from './pages/Preview';
 
 // Context
 import { AuthProvider } from './context/AuthContext';
@@ -88,7 +90,8 @@ function App() {
                       <Orders />
                     </ProtectedRoute>
                   } />
-                  <Route path="/custom-design" element={<CustomDesign />} />
+                  <Route path="/editor-2d" element={<Editor2D />} />
+                  <Route path="/preview" element={<Preview />} />
                   
                   {/* Admin Routes */}
                   <Route path="/admin" element={
@@ -129,6 +132,11 @@ function App() {
                   <Route path="/admin/storage-test" element={
                     <ProtectedRoute>
                       <StorageTest />
+                    </ProtectedRoute>
+                  } />
+                  <Route path="/admin/templates" element={
+                    <ProtectedRoute requireAdmin>
+                      <TemplateManager />
                     </ProtectedRoute>
                   } />
                 </Routes>

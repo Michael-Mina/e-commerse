@@ -143,6 +143,7 @@ const Products: React.FC = () => {
       id: product.id,
       name: product.name,
       price: product.price,
+      quantity: 1,
       image: product.image
     });
   };

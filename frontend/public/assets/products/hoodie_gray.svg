@@ -1,0 +1,16 @@
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo blanco -->
+  <rect width="300" height="300" fill="#FFFFFF"/>
+  
+  <!-- Buzo gris -->
+  <path d="M50 80 L80 80 L80 120 L100 120 L100 200 L60 200 L60 120 L80 120 L80 80 L50 80 Z" fill="#808080" stroke="#666666" stroke-width="2"/>
+  
+  <!-- Capucha -->
+  <path d="M50 80 L80 80 L80 60 L70 50 L60 60 L50 80 Z" fill="#808080" stroke="#666666" stroke-width="2"/>
+  
+  <!-- Área de impresión -->
+  <rect x="60" y="60" width="180" height="180" fill="none" stroke="#FF0000" stroke-width="2" stroke-dasharray="5 5"/>
+  
+  <!-- Texto del producto -->
+  <text x="150" y="280" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Buzo Gris</text>
+</svg>

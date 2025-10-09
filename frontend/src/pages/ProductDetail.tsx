@@ -155,6 +155,7 @@ const ProductDetail: React.FC = () => {
           id: product.id,
           name: product.name,
           price: finalPrice,
+          quantity: 1,
           image: finalImage,
           size: selectedSize || undefined,
           color: selectedColor || undefined

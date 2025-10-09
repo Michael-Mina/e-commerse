@@ -89,7 +89,7 @@ const Cart: React.FC = () => {
                       <div className="flex flex-col sm:flex-row sm:items-center space-y-3 sm:space-y-0 sm:space-x-3">
                         <div className="flex items-center border border-cosmic rounded-lg bg-cosmic-surface w-fit">
                           <button
-                            onClick={() => updateQuantity(item.id, item.quantity - 1, item.size, item.color)}
+                            onClick={() => updateQuantity(item.id, item.quantity - 1)}
                             className="p-2 text-white hover:text-cosmic transition-colors"
                           >
                             <FaMinus className="h-4 w-4" />
@@ -98,7 +98,7 @@ const Cart: React.FC = () => {
                             {item.quantity}
                           </span>
                           <button
-                            onClick={() => updateQuantity(item.id, item.quantity + 1, item.size, item.color)}
+                            onClick={() => updateQuantity(item.id, item.quantity + 1)}
                             className="p-2 text-white hover:text-cosmic transition-colors"
                           >
                             <FaPlus className="h-4 w-4" />
@@ -113,7 +113,7 @@ const Cart: React.FC = () => {
                           </div>
 
                           <button
-                            onClick={() => removeItem(item.id, item.size, item.color)}
+                            onClick={() => removeItem(item.id)}
                             className="p-2 text-red-400 hover:text-red-300 hover:bg-red-900/20 rounded-lg transition-colors"
                           >
                             <FaTrash className="h-5 w-5" />
